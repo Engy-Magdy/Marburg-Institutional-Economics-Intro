@@ -12,8 +12,8 @@ Key topics:
 - 🌍 Comparative analysis of institutional impact on growth
 
 ### Next Steps
-Planning a data-driven project using Python to analyze institutional impact on economic indicators 📉  
-Coming soon!
+A major project is coming soon 🚀  
+Stay tuned for updates 👀
 
 ---
 *Completed: March 18, 2026* 📅
